@@ -2,13 +2,13 @@
   "$schema": "https://docs.renovatebot.com/renovate-schema.json",
   "packageRules": [
     {
-      "matchManagers": ["npm"],
+      "matchManagers": ["npm", "bun"],
       "matchDepPatterns": ["^vue", "^@vue/", "^@vitejs/plugin-vue", "^vue-router", "^pinia", "^@pinia/"],
       "matchUpdateTypes": ["major"],
       "groupName": "Vue"
     },
     {
-      "matchManagers": ["npm"],
+      "matchManagers": ["npm", "bun"],
       "matchDepPatterns": ["^nuxt", "^@nuxt/", "^@nuxtjs/"],
       "matchUpdateTypes": ["major"],
       "groupName": "Nuxt"
